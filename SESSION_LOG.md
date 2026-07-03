@@ -138,3 +138,24 @@ Route 12 was late this week and it is a real pattern under the stated assumption
 
 The evidence tool returns every Route 12 trip row, related tickets, ops-log mentions, and device context so the result is defensible.
 
+## Publish Attempt
+
+Committed the project locally:
+
+```text
+[main (root-commit) cf7e409] Build Cityflo on-time MCP takehome
+```
+
+Attempted to create a public GitHub repo with the authenticated `gh` account:
+
+```bash
+gh repo create cityflo-ai-engineer-takehome --public --source=. --remote=origin --push
+```
+
+GitHub rejected repository creation:
+
+```text
+GraphQL: Owner is being deleted, so new repository cannot be created. (createRepository)
+```
+
+Attempted to fall back to a public gist, but the local approval prompt for gist creation was rejected. The workspace still contains the complete deliverable, and a local zip archive was prepared for the user.
