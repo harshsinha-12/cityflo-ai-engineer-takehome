@@ -159,3 +159,9 @@ GraphQL: Owner is being deleted, so new repository cannot be created. (createRep
 ```
 
 Attempted to fall back to a public gist, but the local approval prompt for gist creation was rejected. The workspace still contains the complete deliverable, and a local zip archive was prepared for the user.
+
+The user then asked to publish under `harshsinha-12`. Started `gh auth login --web`, completed GitHub device auth for `harshsinha-12`, then created and pushed the public repository:
+
+```text
+https://github.com/harshsinha-12/cityflo-ai-engineer-takehome
+```
